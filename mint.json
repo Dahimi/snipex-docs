@@ -1,6 +1,6 @@
 {
   "$schema": "https://mintlify.com/schema.json",
-  "name": "Snipex",
+  "name": "Snippex",
   "logo": {
     "dark": "/logo/dark.svg",
     "light": "/logo/light.svg"
@@ -64,8 +64,7 @@
       "group": "Guides",
       "pages": [
         "guides/domain-filtering",
-        "guides/recency-filtering",
-        "guides/debug-mode"
+        "guides/recency-filtering"
       ]
     },
     {
